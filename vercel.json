@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "api/speak.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/speak", "dest": "/api/speak.js" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}
